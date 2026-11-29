@@ -59,11 +59,11 @@ const I18N = {
     mail_subject: 'VESNA haqida', err_boot: 'Sayt töliq yuklanmadi. Sahifani yangilang.', reload: 'Yangilaş'
   },
   kaa: {
-    nav_sphere: 'Sehirli shar', nav_games: 'Oyınlar', nav_letters: 'Háripner', nav_math: 'Matematika', nav_alphabet: 'Bağanısh', nav_contact: 'Baylanıs',
+    nav_sphere: 'Sehirli shar', nav_games: 'Oyınlar', nav_letters: 'Háripler', nav_math: 'Matematika', nav_alphabet: 'Qollanba', nav_contact: 'Baylanıs',
     hint_spin: 'AYLANDIRIP SAYLAŃ', play_arrow: 'Baslaw →', close: 'Jabıw', scroll: 'SÚRIŃ',
     menu_intro: 'Balalar ushın reńli oyınlar',
     gallery_left: 'VESNA · 28 HÁRIP + ʼ', gallery_right: 'OYIN · REŃ · 3D',
-    tag1: 'Balalar ushın', tag2: 'Jańa álippe', tag3: '40 oyın',
+    tag1: 'Balalar ushın', tag2: 'Jańa álippe', tag3: '41 oyın',
     set_every: 'Kóz dem alıw eskertiwi', set_rest: 'Dem alıw dawamlılığı', min: 'min', sec: 's',
     rest_now: 'Házir dem alamız', eye_now: 'Kóz shınıǵıwı',
     theme_mode: 'Kún / Tún rejimi', theme_day: 'Kún', theme_night: 'Tún',

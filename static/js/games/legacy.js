@@ -52,10 +52,10 @@ export function celebrateKids() {
 
 // ── Background Image Preloader ──────────────────────────────────────────────
 const BG_PATHS = {
-  aurora: './assets/images/glass_aurora_bg_1794753550731.webp',
-  valley: './assets/images/storybook_valley_bg_1794753551314.webp',
-  space: './assets/images/cosmic_nebula_bg_1794753551824.webp',
-  prism: './assets/images/studio_prism_bg_1794753553266.webp'
+  aurora: '/assets/images/glass_aurora_bg_1794753550731.jpg',
+  valley: '/assets/images/storybook_valley_bg_1794753551314.jpg',
+  space: '/assets/images/cosmic_nebula_bg_1794753551824.jpg',
+  prism: '/assets/images/studio_prism_bg_1794753553266.jpg'
 };
 
 const BG_CACHE = {};

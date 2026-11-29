@@ -1,27 +1,27 @@
 const TEXTS = {
   uz: {
-    title: "VESNA KIDS ni o'rnating",
+    title: "VESNA KIDS ni örnating",
     sub: "Tez ochiladi, oflayn ham ishlaydi",
-    button: "O'rnatish",
+    button: "Örnatish",
     close: "Yopish",
-    help: "Chrome: menyu -> O'rnatish yoki Ilovani qo'shish. Safari: Ulashish -> Ekranga qo'shish.",
-    done: "Yo'riqnoma ko'rsatildi"
+    help: "Chrome: menyu -> Örnatish yoki Ilovani qöshish. Safari: Ulashish -> Ekranga qöshish.",
+    done: "Yöriqnoma körsetildi"
   },
   kaa: {
-    title: "VESNA KIDS ti ornat??",
-    sub: "Tez ash?lad?, oflayn da isleydi",
-    button: "Ornat?w",
-    close: "Jab?w",
-    help: "Chrome: menyu -> Ornat?w. Safari: B?lisiw -> Ekranga qos?w.",
-    done: "K?rsetpe k?rsetildi"
+    title: "VESNA KIDS ti ornatıw",
+    sub: "Tez ashıladı, oflayn da isleydi",
+    button: "Ornatıw",
+    close: "Jabıw",
+    help: "Chrome: menyu -> Ornatıw. Safari: Bólisiw -> Ekranǵa qosıw.",
+    done: "Kórsetpe kórsetildi"
   },
   ru: {
-    title: "?????????? VESNA KIDS",
-    sub: "?????? ??????????? ? ???????? ??????",
-    button: "??????????",
-    close: "???????",
-    help: "Chrome: ???? -> ?????????? ??? ???????? ?? ??????? ?????. Safari: ?????????? -> ?? ????? ?????.",
-    done: "?????????? ????????"
+    title: "Установить VESNA KIDS",
+    sub: "Открывается быстро и работает офлайн",
+    button: "Установить",
+    close: "Закрыть",
+    help: "Chrome: меню -> Установить. Safari: Поделиться -> На домашний экран.",
+    done: "Инструкция показана"
   },
   en: {
     title: "Install VESNA KIDS",
@@ -76,7 +76,7 @@ if (!standalone && store.get('vesna-pwa-installed') !== '1') {
     document.getElementById('pwa-install-title').textContent = t.title;
     document.getElementById('pwa-install-sub').textContent = t.sub;
     if (!help.hidden) installBtn.textContent = t.done; else installBtn.textContent = t.button;
-    closeBtn.textContent = '?';
+    closeBtn.textContent = '×';
     closeBtn.setAttribute('aria-label', t.close);
     help.textContent = t.help;
   };

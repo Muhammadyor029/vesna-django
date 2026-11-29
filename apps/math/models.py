@@ -4,6 +4,7 @@ class MathTopic(models.Model):
     order=models.PositiveSmallIntegerField(default=0)
     accent=models.CharField(max_length=16, blank=True)
     art=models.CharField(max_length=32, blank=True)
+    config=models.JSONField(default=dict, blank=True)
     class Meta: ordering=['order']
 class MathTopicTranslation(models.Model):
     topic=models.ForeignKey(MathTopic,related_name='translations',on_delete=models.CASCADE)
@@ -21,4 +22,4 @@ class MathPrompt(models.Model):
     explain=models.TextField(blank=True)
 class MultiplicationTable(models.Model):
     n=models.PositiveSmallIntegerField(unique=True)
-    rows=models.JSONField(default=list)  # [{"m":1,"result":2},...]
+    rows=models.JSONField(default=list)

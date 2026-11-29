@@ -1,0 +1,30 @@
+#math-host .alpha-studio-shell,
+#math-host .alpha-stage-card,
+#math-host .alpha-quiz-card,
+#math-host .alpha-ref-card {
+  background: linear-gradient(155deg, rgb(var(--v-violet-rgb) / 0.38), rgb(6 2 20 / 0.96)) !important;
+}
+
+html[data-theme='light'] #math-host .alpha-studio-shell,
+html[data-theme='light'] #math-host .alpha-stage-card,
+html[data-theme='light'] #math-host .alpha-quiz-card,
+html[data-theme='light'] #math-host .alpha-ref-card {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.95), rgba(220, 234, 245, 0.92)) !important;
+}
+
+#math-host .alpha-head-title {
+  font-size: clamp(30px, 4vw, 52px);
+}
+
+#math-host .alpha-matrix-cell,
+#math-host .alpha-check-opt {
+  border-radius: 18px !important;
+}
+
+#math-host .alpha-check-opt.is-correct {
+  background: rgb(var(--v-cyan-rgb) / 0.3) !important;
+}
+
+#math-host .alpha-check-opt.is-wrong {
+  background: rgb(var(--v-coral-rgb) / 0.3) !important;
+}

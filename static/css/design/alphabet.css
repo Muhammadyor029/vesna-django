@@ -1,0 +1,50 @@
+.alpha-studio-shell,
+.alpha-stage-card,
+.alpha-spotlight,
+.alpha-converter-card,
+.alpha-key-card,
+.alpha-quiz-card,
+.alpha-ref-card,
+.alpha-games-dock {
+  color: var(--v-ink) !important;
+  background: var(--v-panel) !important;
+  border: 1px solid var(--v-line) !important;
+  border-radius: var(--v-tile-radius) !important;
+  box-shadow: var(--v-shadow) !important;
+}
+
+.alpha-head-title,
+.alpha-count-tag,
+.alpha-cell-glyph,
+.alpha-word-chip {
+  font-family: var(--v-display) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.alpha-count-tag,
+.alpha-idea-btn.is-active,
+.alpha-filter-btn.is-active {
+  color: #14213f !important;
+  background: var(--v-saffron) !important;
+}
+
+.alpha-matrix-cell.is-selected {
+  outline: 3px solid var(--v-saffron);
+  outline-offset: -3px;
+}
+
+.alpha-matrix-cell.is-reformed {
+  background: rgb(var(--v-cyan-rgb) / 0.28) !important;
+}
+
+.alpha-subtab.is-active {
+  color: #14213f !important;
+  background: var(--v-turquoise) !important;
+}
+
+.alpha-open-game-btn {
+  color: #14213f !important;
+  background: var(--v-saffron) !important;
+  border-radius: var(--v-pill-radius) !important;
+}

@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "VESNA KIDS ? O'yinli alifbo va matematika",
+  "name": "VESNA KIDS — Öyinli alifbo va matematika",
   "short_name": "VESNA KIDS",
-  "description": "Bolalar uchun o'yinli alifbo, 41 ta interaktiv o'yin, matematika mashqlari va chiroyli 3D tajriba.",
+  "description": "Bolalar uçun öyinli alifbo, 41 ta interaktiv öyin, matematika maşqlari va çiroyli 3D tajriba.",
   "lang": "uz",
   "dir": "ltr",
   "start_url": "/",
@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#f2f1ec",
-  "theme_color": "#120b2e",
+  "background_color": "#08031a",
+  "theme_color": "#08031a",
   "categories": [
     "education",
     "games"

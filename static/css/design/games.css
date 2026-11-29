@@ -1,0 +1,19 @@
+.proj-view-bubble {
+  padding: 8px 14px;
+  border-radius: var(--v-pill-radius);
+  font-family: var(--v-display);
+  font-weight: 700;
+  color: #14213f;
+  background: var(--v-coral);
+  box-shadow: 0 12px 26px rgb(var(--v-coral-rgb) / 0.42);
+}
+
+.gal-cursor-label {
+  padding: 7px 12px;
+  border-radius: var(--v-pill-radius);
+  font-family: var(--v-display);
+  font-weight: 700;
+  color: #14213f;
+  background: var(--v-turquoise);
+  box-shadow: 0 12px 26px rgb(var(--v-cyan-rgb) / 0.42);
+}

@@ -1,0 +1,140 @@
+.dock,
+html[data-theme='dark'] .dock,
+html[data-theme='light'] .dock {
+  top: max(12px, env(safe-area-inset-top));
+  bottom: auto;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 22px;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--v-ink);
+  background: var(--v-panel);
+  border: 1px solid var(--v-line);
+  box-shadow: var(--v-shadow);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+
+html[data-theme='light'] .dock {
+  color: var(--v-ink);
+  border-color: rgba(23, 36, 73, 0.14);
+}
+
+.dock-glass-refract {
+  background: linear-gradient(125deg, rgb(255 255 255 / 0.18), rgb(var(--v-violet-rgb) / 0.2) 48%, rgb(var(--v-cyan-rgb) / 0.16));
+}
+
+.dock::after {
+  background: linear-gradient(90deg, transparent, rgb(var(--v-violet-rgb) / 0.9) 28%, #fff 50%, rgb(var(--v-cyan-rgb) / 0.9) 72%, transparent);
+}
+
+.dock-brand {
+  font-family: var(--v-display);
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: var(--v-saffron);
+  text-shadow: 0 2px 18px rgb(var(--v-violet-rgb) / 0.55);
+}
+
+.dock-tab {
+  height: 42px;
+  padding: 0 15px;
+  border-radius: 14px;
+}
+
+.dock-tab-label {
+  font-family: var(--v-display);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.dock-tab-num { display: none; }
+
+.dock-tab.is-active {
+  color: #14213f;
+  background: var(--v-saffron);
+  box-shadow: 0 8px 24px rgb(var(--v-violet-rgb) / 0.42);
+}
+
+.dock-tab.is-active .dock-tab-label { color: #14213f; }
+
+.dock-active-pill {
+  background: var(--v-saffron);
+  border-radius: 14px;
+}
+
+.dock-icon,
+.dock-menu-btn {
+  height: 42px;
+  min-width: 42px;
+  border-radius: 14px;
+}
+
+.kids-total {
+  gap: 6px;
+  font-family: var(--v-display);
+  font-weight: 700;
+  color: #14213f;
+  background: var(--v-saffron);
+  border-radius: var(--v-pill-radius);
+}
+
+.lang-pop,
+.dock-menu-panel,
+html[data-theme='dark'] .lang-pop,
+html[data-theme='dark'] .dock-menu-panel,
+html[data-theme='light'] .lang-pop,
+html[data-theme='light'] .dock-menu-panel {
+  color: var(--v-ink);
+  background: var(--v-panel);
+  border: 1px solid var(--v-line);
+  border-radius: 20px;
+  box-shadow: var(--v-shadow);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+
+.menu-avail {
+  font-family: var(--v-display);
+  font-weight: 700;
+  color: var(--v-turquoise);
+}
+
+.menu-label,
+.lang-opt small {
+  font-family: var(--v-body);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  color: var(--v-muted);
+}
+
+.menu-btn,
+.lang-opt,
+.chip {
+  font-family: var(--v-body);
+  font-weight: 800;
+}
+
+.chip.is-active {
+  color: #14213f;
+  background: var(--v-saffron);
+  border-color: transparent;
+}
+
+.lang-opt.is-active {
+  background: rgb(var(--v-violet-rgb) / 0.22);
+}
+
+.lang-opt.is-active small { color: var(--v-saffron); }
+
+.pill-btn {
+  min-height: 46px;
+  font-family: var(--v-body);
+  font-weight: 900;
+  border-radius: var(--v-pill-radius);
+}

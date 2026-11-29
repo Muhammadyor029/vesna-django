@@ -1,5 +1,5 @@
-const CACHE = 'vesna-kids-v2';
-const CORE = ['/', '/index.html', '/manifest.webmanifest'];
+const CACHE = 'vesna-kids-v10';
+const CORE = ['/', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -31,10 +31,10 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('/index.html', copy));
+          caches.open(CACHE).then((cache) => cache.put('/', copy));
           return response;
         })
-        .catch(async () => (await caches.match('/index.html')) || Response.error())
+        .catch(async () => (await caches.match('/')) || Response.error())
     );
     return;
   }

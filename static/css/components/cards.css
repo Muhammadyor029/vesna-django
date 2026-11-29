@@ -904,7 +904,7 @@ html[data-theme="light"] .edu-finish-stars {
   }
 }
 
-/* ── Inline Yo'riqnoma Dock inside Alifbo (#view-about) ─────────────────── */
+/* ── Inline Yöriqnoma Dock inside Alifbo (#view-about) ─────────────────── */
 .about-guide-dock {
   position: absolute;
   top: calc(max(12px, env(safe-area-inset-top)) + 68px);

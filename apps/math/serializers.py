@@ -7,6 +7,6 @@ class MathPromptSerializer(serializers.ModelSerializer):
 class MathTopicSerializer(serializers.ModelSerializer):
     translations=MathTopicTranslationSerializer(many=True, read_only=True)
     prompts=MathPromptSerializer(many=True, read_only=True)
-    class Meta: model=MathTopic; fields=['slug','order','accent','art','translations','prompts']
+    class Meta: model=MathTopic; fields=['slug','order','accent','art','config','translations','prompts']
 class MultiplicationTableSerializer(serializers.ModelSerializer):
     class Meta: model=MultiplicationTable; fields=['n','rows']

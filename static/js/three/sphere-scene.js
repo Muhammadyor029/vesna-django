@@ -613,7 +613,7 @@ window.gsap = gsap;
         gsap.to(zoomState, { overview: 0, duration: 0.8, ease: 'power4.out' });
         gsap.killTweensOf(overviewEl);
         gsap.to(overviewEl, { opacity: 0, y: 10, duration: 0.35, ease: 'power2.in' });
-        if (labelVisible) cursorLabel.textContent = "Ma'lumot";
+        if (labelVisible) cursorLabel.textContent = "Maʼlumot";
       }
 
       function closeZoom() {
@@ -1064,7 +1064,7 @@ window.gsap = gsap;
               setCursorLabelVisible(false);
             } else {
               const overZoomed = hit && hit.index === expandedIndex;
-              setCursorLabelVisible(Boolean(overZoomed), overviewOpen ? 'Yopiş' : "Ma'lumot");
+              setCursorLabelVisible(Boolean(overZoomed), overviewOpen ? 'Yopiş' : "Maʼlumot");
             }
           }
         }
@@ -3532,7 +3532,6 @@ window.gsap = gsap;
     // ── 5b. View 3: 28-Letter + ʼ Alphabet Studio ───────────────────────
     viewBuilders.alphabet = () => createAlphabetView();
 
-    // ?? 5c. View 4: Matematika Studio ???????????????????????????????????????
     viewBuilders.math = () => createMathView();
 
     // ── 6. Boot ───────────────────────────────────────────────────────────

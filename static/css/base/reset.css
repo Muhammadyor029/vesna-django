@@ -40,7 +40,7 @@
       background:
         radial-gradient(circle at 20% 20%, rgba(94, 234, 212, .12), transparent 55%),
         radial-gradient(circle at 80% 75%, rgba(104, 181, 255, .14), transparent 55%),
-        url('/assets/images/glass_aurora_bg_1794753550731.webp') center / cover no-repeat;
+        url('/assets/images/glass_aurora_bg_1794753550731.jpg') center / cover no-repeat;
       filter: brightness(.68) saturate(1.18);
       transition: opacity .8s var(--ease);
     }

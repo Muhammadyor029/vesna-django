@@ -1,0 +1,30 @@
+{% load static %}
+<!doctype html>
+<html lang="uz">
+  <head>
+    {% include 'includes/head/meta.html' %}
+    {% include 'includes/head/assets.html' %}
+    {% block extra_head %}{% endblock %}
+  </head>
+  <body data-page="{{ page|default:'sphere' }}">
+    {% include 'includes/chrome/background.html' %}
+
+    {% block sections %}
+      {% include 'pages/sphere.html' %}
+      {% include 'pages/games.html' %}
+      {% include 'pages/alphabet.html' %}
+      {% include 'pages/math.html' %}
+      {% include 'pages/guide.html' %}
+    {% endblock %}
+
+    {% include 'includes/chrome/cursors.html' %}
+    {% include 'includes/game_modal.html' %}
+    {% include 'includes/dock_menu.html' %}
+
+    <div id="root"></div>
+    <noscript><p style="color:#fff;padding:24px;font-family:sans-serif">JavaScript kerak / Нужен JavaScript / JavaScript required.</p></noscript>
+
+    {% include 'includes/chrome/scripts.html' %}
+    {% block extra_scripts %}{% endblock %}
+  </body>
+</html>

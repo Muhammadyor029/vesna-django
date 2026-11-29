@@ -1,0 +1,53 @@
+.about-guide-dock { z-index: 6; }
+
+.about-guide-toggle,
+.about-guide-panel,
+html[data-theme='dark'] .about-guide-panel,
+html[data-theme='light'] .about-guide-panel {
+  color: var(--v-ink);
+  background: var(--v-panel);
+  border: 1px solid var(--v-line);
+  border-radius: 22px;
+  box-shadow: var(--v-shadow);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+
+.about-guide-toggle {
+  color: #14213f;
+  background: var(--v-saffron);
+  font-family: var(--v-display);
+  font-weight: 700;
+}
+
+.about-guide-title {
+  font-family: var(--v-display);
+  font-size: clamp(24px, 3.4vw, 40px);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+.about-guide-sub {
+  font-weight: 800;
+  color: var(--v-muted);
+}
+
+.guide-body {
+  font-family: var(--v-body);
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+.guide-body h3,
+.guide-body strong {
+  font-family: var(--v-display);
+  font-weight: 700;
+  color: var(--v-turquoise);
+}
+
+.about-scroll-hint {
+  font-family: var(--v-body);
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  color: var(--v-muted);
+}

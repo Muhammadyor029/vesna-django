@@ -1,0 +1,43 @@
+@media (max-width: 1180px) {
+  .v-hero { width: min(440px, calc(100vw - 40px)); top: clamp(88px, 15vh, 140px); }
+  .v-hero-title { font-size: clamp(50px, 8vw, 84px); }
+}
+
+@media (max-width: 900px) {
+  .v-hero { width: min(400px, calc(100vw - 32px)); left: 20px; }
+  .v-hero-copy { max-width: 360px; }
+  .gal-side { display: none; }
+}
+
+@media (max-width: 720px) {
+  .dock { padding: 5px; gap: 2px; }
+  .dock-brand,
+  .dock-sep { display: none; }
+  .dock-tab { height: 42px; padding: 0 9px; }
+  .dock-tab-label { font-size: 14px; }
+  .dock-icon,
+  .dock-menu-btn { height: 42px; min-width: 42px; padding: 0 8px; }
+  .v-hero { top: 86px; left: 16px; width: calc(100vw - 32px); }
+  .v-hero-kicker { margin-bottom: 10px; padding: 6px 10px; font-size: 10px; }
+  .v-hero-title { font-size: clamp(42px, 12vw, 62px); }
+  .v-hero-copy { margin-top: 14px; font-size: 14px; }
+  .v-hero-actions { margin-top: 18px; gap: 8px; }
+  .v-cta { min-height: 46px; padding: 0 18px; font-size: 14px; }
+  .v-hero-stats { margin-top: 18px; gap: 12px; font-size: 10px; }
+  .v-hero-stats b { font-size: 17px; }
+  .gal-caption { bottom: 62px; }
+  .gal-hint { bottom: 100px; }
+}
+
+@media (max-width: 480px) {
+  .v-hero { top: 78px; }
+  .v-hero-title { font-size: clamp(38px, 11vw, 52px); }
+  .v-hero-copy { max-width: 300px; }
+  .v-hero-stats { display: none; }
+  .v-cta { flex: 1 1 auto; min-width: 150px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v-cta { transition: none; }
+  body::before { animation: none; }
+}
