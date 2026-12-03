@@ -1,4 +1,4 @@
-const CACHE = 'vesna-kids-v10';
+const CACHE = 'vesna-kids-v11';
 const CORE = ['/', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
