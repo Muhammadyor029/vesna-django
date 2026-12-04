@@ -30,7 +30,7 @@ const I18N = {
     hint_spin: 'AYLANTIRIB TANLANG', play_arrow: 'Boşlaş →', close: 'Yopiş', scroll: 'SURİŞ',
     menu_intro: 'Bolalar uçun rangli öyinlar',
     gallery_left: 'VESNA · 28 HARF + ʼ', gallery_right: 'ÖYIN · RANG · 3D',
-    tag1: 'Bolalar uçun', tag2: 'Yangi alifbo', tag3: '41 ta öyin',
+    tag1: 'Bolalar uçun', tag2: 'Alifbo', tag3: '42 ta öyin',
     set_every: 'Köz uçun dam oliş eslatmasi', set_rest: 'Dam oliş davomiyligi', min: 'daq', sec: 's',
     rest_now: 'Hozir dam olamiz', eye_now: 'Köz maşqi',
     theme_mode: 'Kungi / Tungi rejim', theme_day: 'Kun', theme_night: 'Tun',
@@ -63,7 +63,7 @@ const I18N = {
     hint_spin: 'AYLANDIRIP SAYLAŃ', play_arrow: 'Baslaw →', close: 'Jabıw', scroll: 'SÚRIŃ',
     menu_intro: 'Balalar ushın reńli oyınlar',
     gallery_left: 'VESNA · 28 HÁRIP + ʼ', gallery_right: 'OYIN · REŃ · 3D',
-    tag1: 'Balalar ushın', tag2: 'Jańa álippe', tag3: '41 oyın',
+    tag1: 'Balalar ushın', tag2: 'Álippe', tag3: '42 oyın',
     set_every: 'Kóz dem alıw eskertiwi', set_rest: 'Dem alıw dawamlılığı', min: 'min', sec: 's',
     rest_now: 'Házir dem alamız', eye_now: 'Kóz shınıǵıwı',
     theme_mode: 'Kún / Tún rejimi', theme_day: 'Kún', theme_night: 'Tún',
@@ -96,7 +96,7 @@ const I18N = {
     hint_spin: 'ВРАЩАЙТЕ И ВЫБИРАЙТЕ', play_arrow: 'Начать →', close: 'Закрыть', scroll: 'ЛИСТАЙТЕ',
     menu_intro: 'Яркие игры для детей',
     gallery_left: 'АЛФАВИТ · 28 + ʼ', gallery_right: 'ИГРА · ЦВЕТ · 3D',
-    tag1: 'Для детей', tag2: 'Новый алфавит', tag3: '40 игр',
+    tag1: 'Для детей', tag2: 'Алфавит', tag3: '42 игры',
     set_every: 'Напоминание об отдыхе для глаз', set_rest: 'Длительность отдыха', min: 'мин', sec: 'с',
     rest_now: 'Отдохнём сейчас', eye_now: 'Зарядка для глаз',
     theme_mode: 'Дневной / Ночной режим', theme_day: 'День', theme_night: 'Ночь',
@@ -129,7 +129,7 @@ const I18N = {
     hint_spin: 'SPIN AND PICK', play_arrow: 'Start →', close: 'Close', scroll: 'SCROLL',
     menu_intro: 'Colorful games for kids',
     gallery_left: 'ALPHABET · 28 + ʼ', gallery_right: 'PLAY · COLOR · 3D',
-    tag1: 'For kids', tag2: 'New alphabet', tag3: '40 games',
+    tag1: 'For kids', tag2: 'Alphabet', tag3: '42 games',
     set_every: 'Eye-rest reminder', set_rest: 'Rest length', min: 'min', sec: 's',
     rest_now: 'Rest now', eye_now: 'Eye exercise',
     theme_mode: 'Day / Night mode', theme_day: 'Day', theme_night: 'Night',
@@ -819,7 +819,7 @@ const GUIDE_DATA = {
       { title: '1. 3D sfera', tag: '3D tanlov', items: ['Şarni aylantirib öyin yoki harf tanlang.', 'Kartani ikki marta bosib «Öynaş →» tugmasini bosing.'] },
       { title: `2. Öyinlar (${KIDS_ITEMS.length})`, tag: 'Rasm ovi · söz qurish · xotira', items: ['Har bir öyinda yulduzça toplaysiz, progress paneli töladi.', 'Savollar takrorlanmaydi, tugmalar kattalashib yorqin yonadi.'] },
       { title: '3. PvP duel', tag: '1 vs 1', items: ['«⚔️ PvP» bilan ikki öyinchi bir ekranda bellashadi.', 'Birinchi töğri javob bergan öyinchi yulduzça oladi.'] },
-      { title: '4. Yangi alifbo', tag: '28 harf + ʼ · Ç Ğ Ö Ş', items: ['7. Ğ, 16. Ö, 21. Ş, 22. Ç va ʼ (tutuq belgisi).', 'Harflar jadvalidan ham öyin ochish mumkin.'] }
+      { title: '4. Alifbo', tag: '28 harf + ʼ · Ç Ğ Ö Ş', items: ['7. Ğ, 16. Ö, 21. Ş, 22. Ç va ʼ (tutuq belgisi).', 'Harflar jadvalidan ham öyin ochish mumkin.'] }
     ],
     footLeft: 'Yopiş: ESC yoki «Yopiş».',
     footRight: st('credit')
@@ -830,7 +830,7 @@ const GUIDE_DATA = {
       { title: '1. Sehirli shar', tag: '3D saylaw', items: ['Shardı aylandırıp oyın yamasa hárip saylań.', 'Kartanı eki márte basıp «Oynaw →» túymesin basıń.'] },
       { title: `2. Oyınlar (${KIDS_ITEMS.length})`, tag: 'Súwret awı · sóz qurıw · yad', items: ['Hár oyında juldızsha toplaydı.', 'Sorawlar qaytalanbaydı, túymeler japıraq.'] },
       { title: '3. PvP jarıs', tag: '1 vs 1', items: ['«⚔️ PvP» arqalı eki oyınshı jarısadı.', 'Dáslep durıs juwap bergen juldızsha aladı.'] },
-      { title: '4. Jańa álippe', tag: '28 hárip + ʼ · Ç Ğ Ö Ş', items: ['7. Ğ, 16. Ö, 21. Ş, 22. Ç hám ʼ (tutuq belgisi).', 'Hárip kestesinen de oyın ashıw mumkin.'] }
+      { title: '4. Álippe', tag: '28 hárip + ʼ · Ç Ğ Ö Ş', items: ['7. Ğ, 16. Ö, 21. Ş, 22. Ç hám ʼ (tutuq belgisi).', 'Hárip kestesinen de oyın ashıw mumkin.'] }
     ],
     footLeft: 'Jabıw: ESC yamasa «Jabıw».',
     footRight: st('credit')
@@ -841,7 +841,7 @@ const GUIDE_DATA = {
       { title: '1. Волшебная сфера', tag: '3D-выбор', items: ['Поверните шар и выберите игру или букву.', 'Нажмите на карточку дважды и выберите «Играть →».'] },
       { title: `2. Игры (${KIDS_ITEMS.length})`, tag: 'Поиск картинок · слова · память', items: ['За каждый правильный ответ вы получаете звезду.', 'Вопросы не повторяются, кнопки ярко подсвечиваются.'] },
       { title: '3. PvP-дуэль', tag: '1 на 1', items: ['Кнопка «⚔️ PvP» запускает дуэль на одном экране.', 'Звезду получает тот, кто ответил первым.'] },
-      { title: '4. Новый алфавит', tag: '28 букв + ʼ · Ç Ğ Ö Ş', items: ['Порядок: 7. Ğ, 16. Ö, 21. Ş, 22. Ç и ʼ (тутук-белги).', 'Игру можно открыть и из таблицы букв.'] }
+      { title: '4. Алфавит', tag: '28 букв + ʼ · Ç Ğ Ö Ş', items: ['Порядок: 7. Ğ, 16. Ö, 21. Ş, 22. Ç и ʼ (тутук-белги).', 'Игру можно открыть и из таблицы букв.'] }
     ],
     footLeft: 'Закрыть: ESC или «Закрыть».',
     footRight: st('credit')
@@ -852,7 +852,7 @@ const GUIDE_DATA = {
       { title: '1. Magic sphere', tag: '3D picker', items: ['Rotate the globe to pick a game or letter.', 'Tap a card twice and press Play →.'] },
       { title: `2. Games (${KIDS_ITEMS.length})`, tag: 'Picture hunt · words · memory', items: ['Every correct answer earns a shiny star.', 'Questions never repeat and buttons light up.'] },
       { title: '3. PvP duel', tag: '1 vs 1', items: ['Use «⚔️ PvP» for a two-player duel on one screen.', 'The first correct answer wins a star.'] },
-      { title: '4. New alphabet', tag: '28 letters + ʼ · Ç Ğ Ö Ş', items: ['Order: 7. Ğ, 16. Ö, 21. Ş, 22. Ç and ʼ (tutuq sign).', 'Games can also be opened from the letter table.'] }
+      { title: '4. Alphabet', tag: '28 letters + ʼ · Ç Ğ Ö Ş', items: ['Order: 7. Ğ, 16. Ö, 21. Ş, 22. Ç and ʼ (tutuq sign).', 'Games can also be opened from the letter table.'] }
     ],
     footLeft: 'Press ESC or Close to collapse.',
     footRight: st('credit')
