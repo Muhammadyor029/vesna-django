@@ -28,3 +28,25 @@ html[data-theme='light'] #math-host .alpha-ref-card {
 #math-host .alpha-check-opt.is-wrong {
   background: rgb(var(--v-coral-rgb) / 0.3) !important;
 }
+
+@media (min-width: 961px) {
+  #math-host .math-layout--karra {
+    grid-template-areas:
+      'board stage'
+      'games stage';
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  #math-host .math-layout--karra > .math-topic-board {
+    grid-area: board;
+  }
+
+  #math-host .math-layout--karra > .math-stage-card {
+    grid-area: stage;
+  }
+
+  #math-host .math-layout--karra > .alpha-games-dock {
+    grid-area: games;
+    align-self: start;
+  }
+}
