@@ -29,23 +29,110 @@ html[data-theme='light'] #math-host .alpha-ref-card {
   background: rgb(var(--v-coral-rgb) / 0.3) !important;
 }
 
+#math-host .math-number-guide {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgb(var(--v-cyan-rgb) / 0.22);
+  background: rgb(var(--v-cyan-rgb) / 0.08);
+}
+
+#math-host .math-number-guide-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+#math-host .math-number-guide-head strong {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+#math-host .math-number-guide-head span {
+  font-size: 12px;
+  opacity: 0.72;
+}
+
+#math-host .math-number-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+  gap: 6px;
+}
+
+#math-host .math-number-chip {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#math-host .math-number-chip b {
+  min-width: 16px;
+  color: rgb(var(--v-cyan-rgb));
+  font-size: 14px;
+}
+
+#math-host .math-number-chip span {
+  font-size: 12px;
+  line-height: 1.15;
+}
+
+#math-host .karra-n-row {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+#math-host .karra-n-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 4px;
+}
+
+#math-host .karra-n-num {
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1;
+}
+
+#math-host .karra-n-word {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.72;
+}
+
+html[data-theme='light'] #math-host .math-number-guide {
+  border-color: rgba(2, 132, 199, 0.18);
+  background: rgba(2, 132, 199, 0.06);
+}
+
+html[data-theme='light'] #math-host .math-number-chip {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
 @media (min-width: 961px) {
-  #math-host .math-layout--karra {
+  #math-host .math-layout--inline-games {
     grid-template-areas:
       'board stage'
       'games stage';
     grid-template-rows: auto minmax(0, 1fr);
   }
 
-  #math-host .math-layout--karra > .math-topic-board {
+  #math-host .math-layout--inline-games > .math-topic-board {
     grid-area: board;
   }
 
-  #math-host .math-layout--karra > .math-stage-card {
+  #math-host .math-layout--inline-games > .math-stage-card {
     grid-area: stage;
   }
 
-  #math-host .math-layout--karra > .alpha-games-dock {
+  #math-host .math-layout--inline-games > .math-games-dock {
     grid-area: games;
     align-self: start;
   }
