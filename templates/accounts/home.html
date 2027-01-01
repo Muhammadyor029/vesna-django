@@ -1,0 +1,17 @@
+{% extends 'accounts/base.html' %}
+{% block title %}Mening hisobim{% endblock %}
+{% block content %}
+  <h1 id="heading">Mening hisobim</h1>
+  <p>Salom, <strong>{{ request.user.get_username }}</strong>!</p>
+  <div class="actions">
+    <a class="primary" href="{{ account_site_url }}">VESNA KIDS’ga qaytish</a>
+    <a href="{% url 'accounts:password' %}">Parolni almashtirish</a>
+    {% if request.user.is_superuser %}
+      <a href="{% url 'admin:auth_user_changelist' %}">Hisoblarni boshqarish</a>
+    {% endif %}
+    <form method="post" action="{% url 'accounts:logout' %}">
+      {% csrf_token %}
+      <button type="submit" class="outline">Hisobdan chiqish</button>
+    </form>
+  </div>
+{% endblock %}

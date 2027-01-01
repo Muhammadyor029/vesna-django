@@ -1,0 +1,20 @@
+{% load static %}
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{% block title %}Hisob{% endblock %} · VESNA KIDS</title>
+  <link rel="icon" href="{% static 'assets/favicon.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'css/accounts.css' %}">
+</head>
+<body>
+  <main class="account">
+    <a class="site-link" href="{{ account_site_url }}">← VESNA KIDS</a>
+    <section class="card" aria-labelledby="heading">
+      {% block content %}{% endblock %}
+    </section>
+  </main>
+</body>
+</html>

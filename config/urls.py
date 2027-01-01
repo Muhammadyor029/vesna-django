@@ -36,6 +36,7 @@ def asset(request, path):
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('hisob/', include('apps.accounts.urls')),
     path('api/v1/', include('api.v1.urls')),
     path('sw.js', service_worker),
     path('manifest.webmanifest', web_manifest),

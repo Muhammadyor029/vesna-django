@@ -14,7 +14,7 @@ INSTALLED_APPS = [
     'django.contrib.admin','django.contrib.auth','django.contrib.contenttypes',
     'django.contrib.sessions','django.contrib.messages','django.contrib.staticfiles',
     'corsheaders','rest_framework',
-    'apps.core','apps.content','apps.games','apps.math','apps.progress',
+    'apps.core','apps.content','apps.games','apps.math','apps.progress','apps.accounts',
 ]
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware','whitenoise.middleware.WhiteNoiseMiddleware',
@@ -32,6 +32,7 @@ TEMPLATES = [{
         'django.template.context_processors.request',
         'django.contrib.auth.context_processors.auth',
         'django.contrib.messages.context_processors.messages',
+        'apps.accounts.context.account_site',
         'apps.core.context_processors.site',
     ]},
 }]
@@ -39,9 +40,17 @@ WSGI_APPLICATION = 'config.wsgi.application'
 ASGI_APPLICATION = 'config.asgi.application'
 import dj_database_url
 DATABASES = {'default': dj_database_url.config(default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}", conn_max_age=600)}
+
+LOGIN_URL = '/hisob/kirish/'
+VESNA_PUBLIC_SITE = os.getenv('VESNA_PUBLIC_SITE', 'https://vesnauz.onrender.com/')
+VESNA_ACCOUNTS_ENABLED = (
+    os.getenv('VESNA_ACCOUNTS_ENABLED') == '1'
+    and DATABASES['default']['ENGINE'] == 'django.db.backends.postgresql'
+)
+
 AUTH_PASSWORD_VALIDATORS = [
     {'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator'},
-    {'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator', 'OPTIONS': {'min_length': 8}},
+    {'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator', 'OPTIONS': {'min_length': 12}},
     {'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator'},
     {'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator'},
 ]

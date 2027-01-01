@@ -1,0 +1,70 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #fbf4ff;
+  background: #17152c;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  min-height: 100dvh;
+  margin: 0;
+  background: radial-gradient(ellipse at 22% 0%,#60518395,transparent 55%),
+    radial-gradient(ellipse at 92% 100%,#3f617995,transparent 60%), #17152c;
+}
+.account { width: min(100%, 535px); margin: auto; padding: 28px 16px; }
+.site-link { display: inline-block; margin: 0 0 15px; font-weight: 800; letter-spacing: .045em; }
+.card {
+  border: 1px solid #c6b3e471;
+  padding: clamp(18px, 5vw, 32px);
+  border-radius: 26px;
+  background: linear-gradient(150deg,#a48edd25,transparent 53%), #211b35;
+  box-shadow: inset 0 1px #f6eaff89, 0 20px 48px #100a2460;
+  overflow-wrap: anywhere;
+}
+h1 { font: 700 clamp(27px, 6vw, 38px)/1.1 Georgia, serif; margin: 0 0 14px; }
+p { color: #ddcfee; line-height: 1.5; margin: 0 0 15px; }
+a { color: #eadbff; text-underline-offset: 4px; }
+:is(a, button, input):focus-visible { outline: 2px solid #d7baff; outline-offset: 3px; }
+form, .actions { display: grid; gap: 15px; }
+.field { display: grid; gap: 6px; }
+label { font-weight: 750; }
+input {
+  width: 100%;
+  min-height: 45px;
+  padding: 8px 11px;
+  border: 1px solid #c6b3e485;
+  border-radius: 12px;
+  color: #fff6ff;
+  background: #2c2443;
+  font: inherit;
+  font-size: 16px;
+}
+.help, .errorlist { font-size: .84rem; line-height: 1.45; color: #e1d3f1; }
+.help ul, .errorlist { margin: 0; padding-inline-start: 18px; }
+.errorlist { color: #ffd1d8; }
+.primary, .outline {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  padding: 8px 13px;
+  border-radius: 13px;
+  border: 1px solid #c6b3e485;
+  font: inherit;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.primary { background: #e2d4f7; color: #352649; }
+.outline { background: #33294a; color: #fbf4ff; }
+.alternative { margin: 14px 0 0; }
+@media (prefers-color-scheme: light) {
+  :root { color: #302443; background: #efeaf7; color-scheme: light; }
+  body { background: radial-gradient(ellipse at 20% 0%,#fdf9fe,#e7dff3 62%,#dae8f1); }
+  .card { background: #fffaff; border-color: #ac94ce; }
+  p, .help { color: #544568; }
+  a { color: #573884; }
+  input { color: #352b47; background: #f5effa; border-color: #a891c9; }
+  .errorlist { color: #8b2149; }
+  .primary { background: #5e4285; color: #fffaff; }
+  .outline { background: #ece2f6; color: #392852; }
+}

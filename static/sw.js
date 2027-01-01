@@ -1,4 +1,4 @@
-const CACHE = 'vesna-kids-v17';
+const CACHE = 'vesna-django-accounts-v1';
 const CORE = ['/', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -25,6 +25,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (/^\/(?:hisob|admin)(?:\/|$)/.test(url.pathname)) return;
 
   if (request.mode === 'navigation') {
     event.respondWith(

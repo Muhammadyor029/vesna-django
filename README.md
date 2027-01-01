@@ -40,3 +40,9 @@ python manage.py test
 ## Deploy
 
 `render.yaml` Render Free web service uchun. Build jarayonida migrate, seed va admin yaratiladi. `REDIS_URL` berilmasa `LocMemCache` ishlatiladi.
+
+## VESNA hisoblari
+
+Lokal rejimda Django’ni `python manage.py migrate` va `python manage.py runserver 127.0.0.1:4312 --settings=config.settings.dev` bilan ishga tushiring. Ro‘yxatdan o‘tish va kirish `/hisob/` orqali ishlaydi. Hisob ochish uchun taxallus va parol yetarli. Admin Django’ning `Kirish va ruxsatlar → Foydalanuvchilar` bo‘limidan hisoblarni qo‘shadi, tahrirlaydi, faolligini o‘zgartiradi yoki o‘chiradi. Zarur bo‘lsa, admin hisobini `python manage.py createsuperuser` bilan yarating.
+
+Render’da avval doimiy PostgreSQL manzilini `DATABASE_URL` ga kiriting, keyin `VESNA_ACCOUNTS_ENABLED=1` belgilang. Django migratsiyasi va amaldagi `ensure_admin` buyrug‘i shu bazada bajariladi. Ushbu sahifalar ishlab chiqarish rejimida faqat PostgreSQL ulanganida ochiladi. Statik VESNA’ga havola chiqarish uchun uning Render servisidagi `VITE_VESNA_ACCOUNTS_URL` qiymatini `https://vesna-org.onrender.com/hisob/` qilib, saytni qayta yig‘ing. Parol yoki baza manzilini statik sayt sozlamasiga kiritmang.
