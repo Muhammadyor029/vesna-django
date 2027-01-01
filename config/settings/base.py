@@ -47,6 +47,12 @@ VESNA_ACCOUNTS_ENABLED = (
     os.getenv('VESNA_ACCOUNTS_ENABLED') == '1'
     and DATABASES['default']['ENGINE'] == 'django.db.backends.postgresql'
 )
+VESNA_DATABASE_SCHEMA = 'vesna_app'
+if VESNA_ACCOUNTS_ENABLED:
+    options = DATABASES['default'].setdefault('OPTIONS', {})
+    options['options'] = f'-c search_path={VESNA_DATABASE_SCHEMA}'
+    if options.get('sslmode') not in {'verify-ca', 'verify-full'}:
+        options['sslmode'] = 'require'
 
 AUTH_PASSWORD_VALIDATORS = [
     {'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator'},
