@@ -70,6 +70,7 @@ class AccountFlowTests(TestCase):
     def test_login_uses_throttle_and_rejects_external_return(self):
         self.users.objects.create_user("penguin_6", password=self.password)
         path = reverse("accounts:login")
+        self.assertContains(self.client.get(path), "Taxallus")
         for _ in range(12):
             result = self.client.post(path, {"username": "absent", "password": "wrong"})
             self.assertEqual(result.status_code, 200)

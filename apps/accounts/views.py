@@ -53,6 +53,11 @@ class AccountLogin(AccountsEnabled, LoginView):
     extra_context = {"heading": "Hisobga kirish", "action": "Kirish", "show_signup": True}
     next_page = reverse_lazy("accounts:home")
 
+    def get_form(self, form_class=None):
+        form = super().get_form(form_class)
+        form.fields["username"].label = "Taxallus"
+        return form
+
     def post(self, request, *args, **kwargs):
         username = request.POST.get("username", "").strip().lower()
         if too_many_attempts("login-address", request.META.get("REMOTE_ADDR", ""), 90):
